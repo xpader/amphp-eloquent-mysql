@@ -1,3 +1,5 @@
+
+
 # amphp-eloquent-mysql
 
 Async/coroutine amphp eloquent mysql adapter.
@@ -7,6 +9,12 @@ Amphp mysql adapter to laravel eloquent, combining the connection pool, high con
 Now you have a high concurrency eloquent.
 
 php version >= 8.1, no PDO required, no mysqli required.
+
+## Install
+
+```bash
+composer require pader/amphp-eloquent-mysql
+```
 
 ## Usage
 
